@@ -8,3 +8,5 @@ This is a sample document created to see how the Wiki works.
 
 
 ![Sunflower](https://github.com/Goutham527/Techwriting-sample/blob/main/download.jpg)
+
+[goutham.s@microfocus.com](mailto:goutham.s@microfocus.com)
