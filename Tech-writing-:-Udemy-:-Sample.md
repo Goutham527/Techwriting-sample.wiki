@@ -5,3 +5,6 @@ This is a sample document created to see how the Wiki works.
 
 | Name | Mobile no | Address |
 --- | --- | --- |
+
+
+![Sunflower](https://github.com/Goutham527/Techwriting-sample/blob/main/download.jpg)
